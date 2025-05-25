@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { GameHeader } from '@/components/GameHeader';
-import { Kitchen } from '@/components/Kitchen';
+import { IsometricKitchen } from '@/components/IsometricKitchen';
 import { RecipePanel } from '@/components/RecipePanel';
 import { GameStats } from '@/components/GameStats';
 import { GameMenu } from '@/components/GameMenu';
@@ -52,9 +52,9 @@ const Index = () => {
       />
       
       <div className="container mx-auto px-4 py-6">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-          <div className="lg:col-span-3">
-            <Kitchen 
+        <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
+          <div className="xl:col-span-3">
+            <IsometricKitchen 
               onCompleteOrder={completeOrder}
               orders={orders}
               setOrders={setOrders}
